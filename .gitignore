@@ -1,0 +1,7 @@
+/node_modules/
+/dist/
+/coverage/
+/data/books.json
+/data/books.json.*.tmp
+*.log
+.DS_Store
